@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "symptom_observed": true,
+      "intervention_performed": true,
+      "symptoms_resolved": true,
+      "cause_verified": false,
+      "causal_test_documented": false
+    }
+  ]
+}
