@@ -47,3 +47,7 @@ No result establishes a root cause by itself. This beta implements the documente
 - [Domain cancellation checks](cases/domain-cancellation.md)
 - [Enterprise application consent](cases/oauth-consent.md)
 - [GDAP export lifecycle](cases/gdap-lifecycle.md)
+
+## Detailed operating reference
+
+[Operator guide](OPERATOR-GUIDE.md) includes evidence mappings, complete procedures, parameter and exit-code tables, the rule catalogue, troubleshooting and a real CLI-generated [synthetic result](examples/expected-report.json).
